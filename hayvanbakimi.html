@@ -1,0 +1,464 @@
+<html>
+<head></head>
+<title>Evcil Hayvan Rehberi</title>
+<body>
+<style>
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f5f7f8;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:white;
+    padding:15px 30px;
+    position:sticky;
+    top:0;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav a{
+    margin-right:15px;
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#4CAF50;
+}
+
+input{
+    padding:6px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+section{
+    padding:60px 20px;
+}
+
+#anasayfa{
+    text-align:center;
+    background:white;
+    padding:80px 20px;
+}
+
+#anasayfa h1{
+    font-size:32px;
+    color:#222;
+}
+
+#anasayfa p{
+    font-size:18px;
+    color:#555;
+    max-width:700px;
+    margin:auto;
+}
+
+.card-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:20px;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    width:150px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.post{
+    background:white;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    max-width:700px;
+}
+
+.post h3{
+    margin-top:0;
+    color:#222;
+}
+
+.post p{
+    color:#555;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.btn {
+    padding: 8px 12px;
+    background: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.btn:hover {
+    background: #45a049;
+}
+h3 {
+    scroll-margin-top: 90px;
+}
+
+.post {
+    scroll-margin-top: 90px;
+}
+.images {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+.images img {
+    width: 50%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+</style>
+
+
+<nav>
+
+    <div>
+        <a href="#anasayfa">Ana Sayfa</a>
+        <a href="#hayvanlar">Hayvan Türleri</a>
+        <a href="#bakim">Bakım Rehberleri</a>
+        <a href="#hastalik">Hastalık Belirtileri</a>
+        <a href="#hakkinda">Hakkımızda</a>
+        <a href="#iletisim">İletişim</a>
+    </div>
+
+    <input type="text" placeholder="Ara...">
+
+</nav>
+
+<section id="anasayfa">
+
+    <h1>Evcil Hayvan Rehberi</h1>
+
+    <p>
+        Evcil dostların için doğru bakım, beslenme ve sağlık bilgilerini
+        kolayca bulabileceğin güvenilir bir rehber.
+    </p>
+
+</section>
+
+<section id="hayvanlar">
+
+    <h2>Hayvan Türleri</h2>
+
+   <div class="card-container">
+
+    <div class="card">
+        <div>🐶 Köpek</div>
+        <div class="buttons">
+            <a href="#bakim-kopek" class="btn">Bakım Rehberi</a>
+            <a href="#hastalik-kopek" class="btn">Hastalık Belirtileri</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <div>🐱 Kedi</div>
+        <div class="buttons">
+            <a href="#bakim-kedi" class="btn">Bakım Rehberi</a>
+            <a href="#hastalik-kedi" class="btn">Hastalık Belirtileri</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <div>🐰 Tavşan</div>
+        <div class="buttons">
+            <a href="#bakim-tavsan" class="btn">Bakım Rehberi</a>
+            <a href="#hastalik-tavsan" class="btn">Hastalık Belirtileri</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <div>🐦 Kuş</div>
+        <div class="buttons">
+            <a href="#bakim-kus" class="btn">Bakım Rehberi</a>
+            <a href="#hastalik-kus" class="btn">Hastalık Belirtileri</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <div>🐠 Balık</div>
+        <div class="buttons">
+            <a href="#bakim-balik" class="btn">Bakım Rehberi</a>
+            <a href="#hastalik-balik" class="btn">Hastalık Belirtileri</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <div>🐭 Fare</div>
+        <div class="buttons">
+            <a href="#bakim-fare" class="btn">Bakım Rehberi</a>
+            <a href="#hastalik-fare" class="btn">Hastalık Belirtileri</a>
+        </div>
+    </div>
+
+</div>
+
+</section>
+
+<section id="bakim">
+
+    <h2>Bakım Rehberleri</h2>
+
+    <div class="post">
+        <h3 id="bakim-kopek">🐶 Köpek Bakımı</h3>
+        <p>
+        Köpek bakımı; düzenli beslenme, temizlik, sağlık kontrolleri ve egzersizden oluşur.
+        Köpekler yaşına ve ırkına uygun kaliteli mama ile beslenmelidir, suyu her zaman temiz ve erişilebilir olmalıdır. 
+        Günlük yürüyüşler hem fiziksel sağlık hem de stres atması için önemlidir. Tüy yapısına göre haftada birkaç kez taranmalı, 
+        düzenli banyo yaptırılmalı ve parazit (pire, kene) kontrolleri ihmal edilmemelidir. Aşı takvimi takip edilmeli,
+        yılda en az bir kez veteriner kontrolüne götürülmelidir. Ayrıca köpekler sosyal canlılardır; ilgi, eğitim ve
+        oyun ihtiyacı karşılanmadığında davranış sorunları gelişebilir. Bu yüzden hem fiziksel hem de zihinsel olarak
+        aktif tutulmaları gerekir.
+        </p>
+        <p>
+          <div class="images">
+              <img src="kopek.jpg" alt="Köpek 1">
+              <img src="kopek2.jpg" alt="Köpek 2">
+          </div>
+        </p>
+    </div>
+
+    <div class="post">
+        <h3 id="bakim-kedi">🐱 Kedi Bakımı</h3>
+        <p>
+          Kediler dengeli ve yaşına uygun mama ile beslenmeli, suyu sürekli temiz olmalıdır. Kum kabı her gün temizlenmeli 
+          çünkü kediler hijyen konusunda hassastır. Tüy yapısına göre düzenli taranmalı ve tüy yumağı oluşumu önlenmelidir. 
+          Aşıları ve iç-dış parazit kontrolleri düzenli yapılmalı, yılda en az bir kez veteriner kontrolü yapılmalıdır. Kediler 
+          bağımsız görünse de ilgi, oyun ve güvenli bir yaşam alanına ihtiyaç duyarlar.
+        </p>
+        <p>
+          <div class="images">
+              <img src="kedi.jpg" alt="Kedi 1">
+              <img src="kedi2.jpg" alt="Kedi 2">
+          </div>
+        </p>
+    </div>
+
+    <div class="post">
+        <h3 id="bakim-tavsan">🐰 Tavşan Bakımı</h3>
+        <p>
+           Tavşanlar temel olarak ot, yeşillik ve özel tavşan yemleriyle beslenir. Sindirim sistemleri hassas olduğu için 
+           yanlış gıdalar verilmemelidir. Temiz, geniş ve güvenli bir yaşam alanına ihtiyaçları vardır. Kafesleri düzenli 
+           temizlenmeli, dişleri sürekli uzadığı için kemirme ihtiyaçları karşılanmalıdır. Strese çok duyarlı oldukları için sakin 
+           bir ortamda tutulmaları önemlidir.
+        </p>
+        <p>
+            <div class="images">
+                <img src="tavsan.jpg" alt="Tavşan 1">
+                <img src="tavsan2.jpg" alt="Tavşan 2">
+            </div>
+        </p>
+    </div>
+
+    <div class="post">
+        <h3 id="bakim-kus">🐦 Kuş Bakımı</h3>
+        <p>
+            Kuşlar türüne uygun yemlerle beslenmeli ve taze su sürekli bulundurulmalıdır. Kafesleri geniş olmalı, uçma ve hareket 
+            etme imkânı sağlanmalıdır. Kafes temizliği düzenli yapılmalı ve hijyen korunmalıdır. Sosyal canlılar oldukları için 
+            ilgi ve iletişim isterler, yalnız kaldıklarında stres yaşayabilirler. Tırnak ve gaga bakımı da gerektiğinde yapılmalıdır.
+        </p>
+        <p>
+            <div class="images">
+                <img src="kus.jpg" alt="Kuş 1">
+                <img src="kus2.jpg" alt="Kuş 2">
+            </div>
+        </p>
+    </div>
+
+    <div class="post">
+        <h3 id="bakim-balik">🐠 Balık Bakımı</h3>
+        <p>
+            Balıklar türüne uygun yemlerle, düzenli ve kontrollü şekilde beslenmelidir; fazla yem suyu kirleterek hastalıklara 
+            yol açabilir. Akvaryum suyu temiz ve dengeli olmalı, filtre sistemi düzenli çalıştırılmalıdır. Su sıcaklığı ve pH değeri 
+            balık türüne göre ayarlanmalıdır. Akvaryum haftalık olarak kısmi su değişimiyle temizlenmelidir. Ani su değişimleri 
+            balıkları strese sokabilir. Işıklandırma ve akvaryum düzeni doğal yaşam ortamına benzetilmeli, balıkların saklanabileceği 
+            alanlar oluşturulmalıdır. Sağlıklı bir yaşam için ortam stabil ve stres faktörlerinden uzak tutulmalıdır.
+        </p>
+        <p>
+            <div class="images">
+                <img src="balik.jpg" alt="Balık 1">
+                <img src="balik2.jpg" alt="Balık 2">
+            </div>
+        </p>
+    </div>
+
+    <div class="post">
+        <h3 id="bakim-fare">🐭 Fare Bakımı</h3>
+        <p>
+            Evcil fareler küçük kemirgen yemleri, tahıllar ve taze gıdalarla beslenir. Kafesleri temiz, güvenli ve kaçamayacak 
+            şekilde olmalıdır. Sürekli kemirme ihtiyacı olduğu için ahşap oyuncaklar verilmelidir. Sosyal hayvanlardır, yalnız 
+            bırakılmamaları daha sağlıklıdır. Temizlik ve düzenli veteriner kontrolü onların sağlıklı yaşaması için önemlidir.
+        </p>
+        <p>
+            <div class="images">
+                <img src="fare.jpg" alt="Fare 1">
+                <img src="fare2.jpg" alt="Fare 2">
+            </div>
+        </p>
+    </div>
+
+</section>
+
+<section id="hastalik">
+
+    <h2>Hastalık Belirtileri</h2>
+
+    <div class="post">
+
+        <h3 id="hastalik-kopek">🐶 Köpeklerde Hastalık Belirtileri</h3>
+        <p>İştahsızlık, su içmede artış veya azalma, halsizlik ve oyun isteğinin kaybolması sık görülür. Kusma, ishal, 
+            kabızlık, ateş ve titreme önemli belirtilerdir. Öksürük, nefes darlığı, burun akıntısı ve gözlerde sulanma solunum 
+            yolu hastalıklarını gösterebilir.Tüylerde matlaşma, aşırı tüy dökülmesi ve kötü koku da dikkat edilmesi gereken 
+            işaretlerdir. Topallama, eklem ağrısı, ani agresiflik veya içine kapanma davranış değişiklikleri de hastalık 
+            belirtisidir.
+        </p>
+        <p>
+            <div class="images">
+                <img src="kopek3.jpg" alt="Köpek 1">
+                <img src="kopek4.jpg" alt="Köpek 2">
+            </div>
+        </p>
+
+    </div>
+
+    <div class="post">
+
+        <h3 id="hastalik-kedi">🐱 Kedilerde Hastalık Belirtileri</h3>
+        <p>
+            İştah kaybı, su tüketiminde değişiklik, saklanma ve aşırı uyuma yaygındır. Kusma, ishal veya kabızlık sindirim 
+            problemlerini gösterebilir. Hapşırma, göz ve burun akıntısı üst solunum yolu hastalıklarında görülür.Tüylerin yağlı, mat 
+            veya düzensiz görünmesi, aşırı yalanma veya tüy dökülmesi de önemli belirtilerdir. Tuvalet dışına idrar yapma, kum kabına 
+            gitmeme ve ani agresiflik değişimleri de hastalık işareti olabilir.
+        </p>
+        <p>
+            <div class="images">
+                <img src="kedi3.jpg" alt="Kedi 1">
+                <img src="kedi4.jpg" alt="Kedi 2">
+            </div>
+        </p>
+
+    </div>
+
+    <div class="post">
+
+        <h3 id="hastalik-tavsan">🐰 Tavşanlarda Hastalık Belirtileri</h3>
+        <p>
+           En kritik belirti iştahsızlıktır; tavşanlar az yemeye başladığında ciddi risk oluşur. Dışkı sayısında azalma, küçük veya 
+           tamamen kesilmesi acil durum göstergesidir. Hareketsizlik, sürekli saklanma ve diş gıcırdatma ağrı belirtisidir.Şişkinlik, 
+           karın sertliği ve gaz problemleri sık görülür. Burun akıntısı, hapşırma ve gözlerde sulanma solunum yolu hastalıklarını 
+           gösterir. Kulak kaşıma, kızarıklık ve baş eğme de ciddi belirtilerdir.
+        </p>
+        <p>
+            <div class="images">
+                <img src="tavsan3.jpg" alt="Tavşan 1">
+                <img src="tavsan4.jpg" alt="Tavşan 2">
+            </div>
+        </p>
+
+    </div>
+
+    <div class="post">
+
+        <h3 id="hastalik-kus">🐦 Kuşlarda Hastalık Belirtileri</h3>
+        <p>
+           Tüy kabartma, halsizlik ve sürekli uyuma en yaygın erken belirtilerdir. Yem yememe, kilo kaybı ve kafes dibinde durma 
+           ciddi uyarıdır.Nefes alırken zorlanma, kuyruk sallanması ve açık ağızla nefes alma solunum problemi göstergesidir. Dışkı 
+           renginde değişim, sulu dışkı veya tamamen kesilmesi önemlidir. Ses azalması, ötmemek ve dengesiz duruş da hastalık 
+           belirtisidir.
+        </p>
+        <p>
+            <div class="images">
+                <img src="kus3.jpg" alt="Kuş 1">
+                <img src="kus4.jpg" alt="Kuş 2">
+            </div>
+        </p>
+
+    </div>
+
+    <div class="post">
+
+        <h3 id="hastalik-balik">🐠 Balıklarda Hastalık Belirtileri</h3>
+        <p>
+          Sürekli su yüzeyinde hava alma, hızlı solunum ve iştahsızlık önemli belirtilerdir. Renk solması, yüzgeçlerde erime ve 
+          pullarda dökülme sık görülür.Vücutta beyaz noktalar, pamuksu oluşumlar veya lekeler parazit ve mantar hastalıklarını 
+          gösterebilir. Dengesiz yüzme, yan yatma, ters dönme veya dipte hareketsiz kalma ciddi durumdur. Sürekli cama sürtünme 
+          (kaşınma davranışı) da hastalık belirtisidir.
+        </p>
+        <p>
+            <div class="images">
+                <img src="balik3.jpg" alt="Balık 1">
+                <img src="balik4.jpg" alt="Balık 2">
+            </div>
+        </p>
+
+    </div>
+
+    <div class="post">
+
+        <h3 id="hastalik-fare">🐭 Farelerde Hastalık Belirtileri</h3>
+        <p>
+            Hareketsizlik, hızlı kilo kaybı ve tüylerin kabarık görünmesi sık görülür. Burun ve göz akıntısı, hapşırma ve nefes 
+            almada zorlanma solunum yolu hastalıklarını gösterir.İştahsızlık, su içmeme ve saklanma davranışı artar. Ciltte yaralar, 
+            tüy dökülmesi ve kaşıntı da yaygın belirtilerdir. Denge kaybı, titreme veya anormal hareketler sinir sistemi sorunlarına 
+            işaret edebilir.
+        </p>
+        <p>
+            <div class="images">
+                <img src="fare3.jpg" alt="Fare 1">
+                <img src="fare4.jpg" alt="Fare 2">
+            </div>
+
+    </div>
+
+</section>
+
+<section id="hakkinda">
+
+    <h2>Hakkımızda</h2>
+
+    <div class="post">
+        <p>
+            Bu site evcil hayvan sahiplerine doğru ve güvenilir bilgiler sunmak için hazırlanmıştır.
+        </p>
+    </div>
+
+</section>
+
+<section id="iletisim">
+
+    <h2>İletişim</h2>
+
+    <div class="post">
+        <p>E-Mail: petbakimi@gmail.com</p>
+        <p>Instagram: @petbakimi</p>
+    </div>
+
+</section>
+</body>
